@@ -1,1 +1,1 @@
-Changed by User 2
+Both User 1 and User 2 changes are included.
